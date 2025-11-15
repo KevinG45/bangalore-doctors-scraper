@@ -70,7 +70,7 @@ The scraper extracts the following information:
 
 1. Clone this repository:
 ```bash
-git clone https://github.com/YOUR_USERNAME/bangalore-doctors-scraper.git
+git clone https://github.com/KevinG45/bangalore-doctors-scraper.git
 cd bangalore-doctors-scraper
 ```
 
@@ -251,7 +251,7 @@ The dataset enables various analyses:
 ## Dataset Link
 
 The generated dataset is available on Kaggle:
-[Bangalore Doctors Dataset](https://www.kaggle.com/YOUR_USERNAME/bangalore-doctors-practo)
+[Bangalore Doctors Dataset](https://www.kaggle.com/datasets/kevinmathewsgeorge/bangalore-doctors-dataset-from-practo)
 
 ## Related Projects
 
@@ -304,9 +304,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 For questions, issues, or collaboration:
 
-- GitHub: [Your GitHub Profile]
-- Email: [Your Email]
-- Kaggle: [Your Kaggle Profile]
+- GitHub: [@KevinG45](https://github.com/KevinG45)
+- Email: kmgs452003@gmail.com
+- Kaggle: [@kevinmathewsgeorge](https://www.kaggle.com/kevinmathewsgeorge)
 
 ## Disclaimer
 
